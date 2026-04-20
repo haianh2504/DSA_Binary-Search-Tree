@@ -1,0 +1,32 @@
+# --- VS Code specific ---
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# --- OS rác ---
+.DS_Store
+Thumbs.db
+
+# --- C++ specific ---
+*.o
+*.obj
+*.exe
+*.out
+*.app
+# Thư mục build của CMake hoặc các trình biên dịch
+build/
+.cache/
+
+# --- Java specific ---
+*.class
+# Thư mục build của Maven/Gradle
+target/
+bin/
+.gradle/
+build/
+
+# --- Log files ---
+*.log
